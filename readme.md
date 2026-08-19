@@ -1,5 +1,3 @@
-# Git Practice
+## Introduction
 
-Learning Git, branches, forks and pull requests.# Git Practice
-
-Learning Git, branches, forks and pull requests.
+This repository is used to practice GitHub collaboration.
